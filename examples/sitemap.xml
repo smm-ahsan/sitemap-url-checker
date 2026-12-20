@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc></url>
+  <url><loc>https://example.com/about/</loc></url>
+  <url><loc>https://example.com/services/</loc></url>
+  <url><loc>https://example.com/services/seo/</loc></url>
+  <url><loc>https://example.com/pricing/</loc></url>
+  <url><loc>https://example.com/contact</loc></url>
+  <url><loc>http://example.com/old-page/</loc></url>
+  <url><loc>https://example.com/Blog/SEO-Tips/</loc></url>
+  <url><loc>https://example.com/search/?q=seo</loc></url>
+  <url><loc>https://example.com/about/#team</loc></url>
+  <url><loc>https://example.com/my page/</loc></url>
+  <url><loc>https://example.com/blog/the-complete-beginners-guide-to-technical-seo-and-sitemap-optimisation-for-small-business-websites/</loc></url>
+  <url><loc>https://example.com/services/seo/</loc></url>
+</urlset>
