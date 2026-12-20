@@ -1,0 +1,5 @@
+# Sample plain-text URL list (one URL per line, # lines are comments)
+https://example.com/
+https://example.com/about/
+https://example.com/about/
+http://example.com/legacy-page
